@@ -1,4 +1,4 @@
-## Database definition
+## Database Table definitions
 CREATE TABLE `GeneAnnotation` (
   `gene` varchar(10) NOT NULL,
   `curation` varchar(5000) NOT NULL,
@@ -134,3 +134,12 @@ CREATE TABLE `g1000` (
   `eurFreq` varchar(45) DEFAULT NULL,
   KEY `index` (`chr`,`pos`,`ref`,`alt`)
 );
+
+## JAR Installation
+1. Copy config/config-sample.ini into config/config.ini
+2. Customize config.ini with the parameters specific to your local environment
+3. Build the Java source files into a JAR file. Be sure to include config/config.ini in the JAR.
+
+## Linux Files setup
+1. Setup your file structure to match that indicated by the constructCommandArray() method in hmvv/io/SampleEnterCommands.java.
+2. The .txt files are produced by bash pipeline scripts (not yet uploaded to github). More information will be provided at a later date.
