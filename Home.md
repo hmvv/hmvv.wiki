@@ -22,7 +22,7 @@ CREATE TABLE `Samples` (
   `callerID` varchar(45) DEFAULT NULL,
   `runDate` date DEFAULT NULL,
   `note` varchar(200) DEFAULT NULL,
-  `enteredBy` varchar(45) DEFAULT 'niyunyun',
+  `enteredBy` varchar(45) DEFAULT '',
   PRIMARY KEY (`ID`),
   KEY `id` (`ID`,`assay`,`instrument`)
 );
